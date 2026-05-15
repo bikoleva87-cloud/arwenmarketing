@@ -1,0 +1,8 @@
+.env
+MASTER_CONTEXT.md
+references/
+logs/
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
